@@ -9,3 +9,5 @@ Cố gắng dùng cấu trúc dưới đây để làm mới source và thử l�
 sudo apt-get autoremove
 sudo apt update & sudo apt upgrade -y
 ```
+
+## Kiểm tra khả năng chịu tải hệ thống

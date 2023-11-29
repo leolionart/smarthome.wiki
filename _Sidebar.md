@@ -6,9 +6,12 @@
 * [NAS](https://github.com/leolionart/smarthome/wiki/NAS)
 * [Cloud Backup]()
 * [HomeBridge](https://github.com/leolionart/smarthome/wiki/%C4%90%C6%B0a-thi%E1%BA%BFt-b%E1%BB%8B,-camera-l%C3%AAn-Apple-Homekit)
-* [Dashboard theo dõi](https://github.com/leolionart/smarthome/wiki/Theo-d%C3%B5i-h%E1%BB%87-th%E1%BB%91ng-HomeLab)
-* [Pi]()
+* [Dashboard theo dõi](https://github.com/leolionart/smarthome/wiki/Monitor-system-HomeLab)
+* [Mở rộng bộ nhớ RAM bằng SDCard](https://github.com/leolionart/smarthome/wiki/Use-memory-card-as-RAM)
 
 ### Các vấn đề thường gặp
-* [Gỡ Docker và Pontainer](https://github.com/leolionart/smarthome/wiki/FAQ)
+* [Câu hỏi thường gặp](https://github.com/leolionart/smarthome/wiki/FAQ)
+* [Các câu lệnh phổ biến](https://github.com/leolionart/smarthome/wiki/Frequently-used-command)
+* [Docker gặp lỗi](https://github.com/leolionart/smarthome/wiki/Frequently-used-command#d%E1%BB%ABng-v%C3%A0-xo%C3%A1-t%E1%BA%A5t-c%E1%BA%A3-containers)
+* [Thao tác với Linux](https://github.com/leolionart/smarthome/wiki/Frequently-used-command#thao-t%C3%A1c-v%E1%BB%9Bi-linux)
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
