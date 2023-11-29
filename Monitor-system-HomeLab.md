@@ -1,13 +1,16 @@
 ## Thiết lập hệ thống theo dõi Home LAB
 ![](https://egg.d.pr/i/zRDjAi.jpg)
 
-### Sử dụng Prometheus và InluxDB để show hiển thị dữ liệu bằng grafana
+### Sử dụng Prometheus và InfluxDB để show hiển thị dữ liệu bằng grafana
 Tôi muốn theo dõi trực quan các dữ liệu thu thập từ cảm biến, tốc độ mạng hiện tại, tiền điện sử dụng hàng tháng. Tập trung tất cả trên một dashboard
-1. Promehteus: Chứa metrics trong RAM
-2. Grafana: Dựng dashboard trực quan
-3. SNMP_exporter: Đọc dữ liệu từ Mikrotik Router
-4. Node-exporter: Đọc dữ liệu từ linux. Có thể dùng cadvisor có thể xem chi tiết hơn các node đang chiếm dụng tài nguyên
-5. Node-RED: Xây dựng flow dữ liệu đưa vào InluxDB. Chi tiết các flow hữu ích
+| Serices | Description
+|--------------|-------
+| Node-RED | Thiết lập các automation flows, tuỳ biến thêm kịch bản mới
+| InfluxDB | Chứa dữ liệu log từ Node-RED gửi về
+| Prometheus | Đóng vai trò trigger để collect dữ liệu từ các service lấy dữ liệu. Lưu tạm trên RAM
+| Node_exporter | Đọc các chỉ số hệ thống linux (CPU, RAM, Nhiệt độ...)
+| SNMP_exporter | Đọc các chỉ số trên Mikrotik (tốc độ mạng, số thiết bị đang kết nối)
+| Grafana | Đóng vai trò visually các dữ liệu trên dưới dạng dashboard
 
 
 **NodeRED-Flow**
@@ -18,6 +21,8 @@ Tôi muốn theo dõi trực quan các dữ liệu thu thập từ cảm biến,
 ![](https://egg.d.pr/i/FbA9oe.jpg)
 
 ### Theo dõi bằng widget & nhận thông báo trên IOS
+![](https://egg.d.pr/i/kUYfiu.jpg)
+
 Làm thế nào để biết khi nào cần cập nhật, hệ thống đang bị quá tải hay không, bị sụp nguồn hay không?
 1. Cài app [Scriptable](https://scriptable.app/)
 2. Tạo mới scripts

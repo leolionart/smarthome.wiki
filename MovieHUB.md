@@ -1,3 +1,5 @@
+![](https://egg.d.pr/i/KB4YQS.jpg)
+
 | Serices | Description
 |--------------|-------
 | Plex | Tự tạo server xem phim ở nhà
@@ -6,5 +8,4 @@
 | Sonarr | Quản lí phim bộ
 | Prowlarr | Sẽ tìm nguồn tải phim cho 2 cái trên
 | Bazarr | Tự động tải sub việt, sub anh theo tên phim
-
 
