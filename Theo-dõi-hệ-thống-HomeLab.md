@@ -1,6 +1,3 @@
-
-Dành cho các nhu cầu theo dõi, thống kê và tuỳ biến sâu dính dáng nhiều tới phần cứng để có thể xài được các cảm biến, thiết bị giá rẻ hoạt động chung với toàn bộ hệ thống hiện tại
-
 ## Thiết lập hệ thống theo dõi Home LAB
 ![](https://egg.d.pr/i/zRDjAi.jpg)
 
