@@ -54,7 +54,7 @@ curl -sk https://raw.githubusercontent.com/leolionart/smarthome/main/Z2M-RPI/Zig
 
 ---
 
-<img align="left" src="https://egg.d.pr/i/Ldw9U4.jpg" alt="HomeKit" height="100" width="100" style="margin-left: 15px;" />
+<img align="left" src="https://egg.d.pr/i/Ldw9U4.jpg" alt="HomeKit" height="100" width="100" style="margin: 10px;" />
 
 
 ### HomeKit
