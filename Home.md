@@ -54,14 +54,15 @@ curl -sk https://raw.githubusercontent.com/leolionart/smarthome/main/Z2M-RPI/Zig
 
 ---
 
-<img align="left" src="https://egg.d.pr/i/Ldw9U4.png" alt="HomeKit" height="100" width="100"/>
+<img align="left" src="https://egg.d.pr/i/Ldw9U4.jpg" alt="HomeKit" height="100" width="100" style="margin-left: 15px;" />
+
 
 ### HomeKit
 [HUB Zigbee đa năng](https://github.com/leolionart/smarthome/wiki/L%C3%A0m-HUB-Zigbee-%C4%91a-n%C4%83ng)  <br> [HomeBridge](https://github.com/leolionart/smarthome/wiki/%C4%90%C6%B0a-thi%E1%BA%BFt-b%E1%BB%8B,-camera-l%C3%AAn-Apple-Homekit#thi%E1%BA%BFt-l%E1%BA%ADp-homebridge) | [Scryted Camera](https://github.com/leolionart/smarthome/wiki/%C4%90%C6%B0a-thi%E1%BA%BFt-b%E1%BB%8B,-camera-l%C3%AAn-Apple-Homekit#thi%E1%BA%BFt-l%E1%BA%ADp-scryted)
 
 ---
 
-<img align="left" src="https://egg.d.pr/i/mODiov.png" alt="HomeKit" height="120" width="120"/>
+<img align="left" src="https://egg.d.pr/i/mODiov.jpg" alt="Movie" height="120" width="120"/>
 
 ### MovieHub
 [Server Giải trí](https://github.com/leolionart/smarthome/wiki/MovieHUB) <br> [Grafana + NodeRED + InfluxDB + Prometheus](https://github.com/leolionart/smarthome/wiki/Monitor-system-HomeLab)
