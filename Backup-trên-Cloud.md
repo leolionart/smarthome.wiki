@@ -24,6 +24,13 @@ $ wget https://mega.nz/linux/repo/Raspbian_10.0/Release.key && sudo apt-key add 
 $ sudo dpkg --add-architecture armhf
 $ sudo nano /etc/apt/sources.list.d/mega.nz.list
 ```
+then pasting the indicated code below:
+```
+# Source Repository for Mega-CMD and Mega Desktop (For Raspbian ARM)`
+# Updated Mega Repo with 4092 bit Release Key`
+deb [arch=armhf] https://mega.nz/linux/repo/Raspbian_10.0/ ./
+```
+
 
 # Install mega-sync:
 `sudo apt update && sudo apt install megacmd`
