@@ -46,4 +46,6 @@ NASpath = /mnt/sda1
 `$ sudo nano /etc/fstab`
 ```
 UUID=a63e1694-79fe-4d7d-9e69-a9d4f67ce28a /mnt/sda1 ext4 defaults,auto,users,rw,nofail,noatime 0 0
+UUID=03055c59-3346-451a-be85-7ac95c4ae633 /mnt/sda1 ext4 defaults,auto,users,rw,nofail,noatime 0 0
+
 ```
