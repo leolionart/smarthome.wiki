@@ -25,6 +25,7 @@ NASpath = /mnt/sda1
 
 ## Mounting the Drive to the Raspberry Pi
 - Kiểm tra danh sách ổ đĩa: `$ lsblk -f` or `lsblk`
+- Format disk (Optional): `sudo mkfs -t ext4 /dev/sdb1`
 - Tạo điểm mount: `$ sudo mkdir -p /mnt/sda1`
 - Mount: `$ sudo mount /dev/sda1 /mnt/sda1`
 - Cấp quyền: `$ sudo chown -R pi:pi /mnt/sda1`
