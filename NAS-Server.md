@@ -24,14 +24,14 @@ NASpath = /mnt/sda1
 > Nếu không setup theo định dạng này thì bỏ qua để không làm giảm tốc độ đọc
 
 ## Mounting the Drive to the Raspberry Pi
-- Kiểm tra danh sách ổ đĩa: `$ lsblk`
+- Kiểm tra danh sách ổ đĩa: `$ lsblk -f` or `lsblk`
 - Tạo điểm mount: `$ sudo mkdir -p /mnt/sda1`
 - Mount: `$ sudo mount /dev/sda1 /mnt/sda1`
 - Cấp quyền: `$ sudo chown -R pi:pi /mnt/sda1`
 
 
 ## Cấp riêng quyền đọc ghi cho pi trong folder bất kỳ
-`$ sudo chown -R pi:pi /mnt/sda1/Film`
+`$ sudo chown -R pi:pi /mnt/sda1`
 ## Kiểm tra phân quyền
 `$ ls -l /mnt/sda1`
 ## Thêm user vào nhóm đã được phân quyền
@@ -47,5 +47,5 @@ NASpath = /mnt/sda1
 ```
 UUID=a63e1694-79fe-4d7d-9e69-a9d4f67ce28a /mnt/sda1 ext4 defaults,auto,users,rw,nofail,noatime 0 0
 UUID=03055c59-3346-451a-be85-7ac95c4ae633 /mnt/sda2 ext4 defaults,auto,users,rw,nofail,noatime 0 0
-
+UUID=586a5114-39ee-4aae-bc0a-30b6ae315949 /mnt/sda3 ext4 defaults,auto,users,rw,nofail,noatime 0 0
 ```
