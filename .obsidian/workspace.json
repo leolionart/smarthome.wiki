@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "nhung-du-an-thu-vi-voi-homelab/lam-dep-trang-tri-khong-gian-lam-viec-giai-tri/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "README"
             }
           }
         ]
@@ -169,13 +169,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "18b524fb774d29d2",
+  "active": "e8e5f387c22a6ffc",
   "lastOpenFiles": [
+    "nhung-du-an-thu-vi-voi-homelab/chia-se-file-trong-mang-lan-backup-du-lieu/README.md",
+    "cai-dat-install/apple-homekit-cho-thiet-bi-khong-ho-tro/README.md",
+    "cai-dat-install/diy-thiet-bi-ho-tro-apple-homekit/README.md",
+    "kien-thuc-nen-tang-can-biet-truoc-khi-bat-dau/README.md",
+    "nhung-du-an-thu-vi-voi-homelab/he-thong-giai-tri-xem-phim-tai-nha-mien-phi/README.md",
+    "_Sidebar.md",
+    "nhung-du-an-thu-vi-voi-homelab/lam-dep-trang-tri-khong-gian-lam-viec-giai-tri/cau-hinh-ambilight-led-cho-tv-gia-tang-trai-nghiem-xem.md",
     "Ambilight cho TV.md",
+    "README.md",
     "Adguard-Home:-Sửa-lỗi-fail-to-bind-on-port-53.md",
     "Backup-trên-Cloud.md",
     "NAS-Server.md",
-    "README.md",
     "FAQ.md"
   ]
 }
